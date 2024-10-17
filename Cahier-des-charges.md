@@ -1,4 +1,4 @@
-### CAHIER DES CHARGES
+# CAHIER DES CHARGES
 
 Projet : Système de gestion des réservations et des tables pour "La Bonne Fourchette"
 
