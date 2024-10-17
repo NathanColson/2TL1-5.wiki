@@ -38,6 +38,8 @@ En mettant en place un logiciel qui permet de :
 
 ## 3. Parties Prenantes
 
+Les personnes impliquées dans la création du logiciel :
+
 - Client : Chef Gaston Gourmet, responsable du restaurant "La Bonne Fourchette".
 - Prestataire : Nathan Colson et Hugo Noppe (groupe : 2LT1-5).
 - Utilisateurs finaux : Le personnel de salle, les hôtes et hôtesses en charge des réservations.
@@ -61,19 +63,20 @@ Le système sera utilisé par :
 - Les serveurs et le personnel de salle : Pour suivre et enregistrer les commandes, ainsi que
 l’état des tables (occupées, libres, en nettoyage).
 
+Ces utilisateurs feront des retours au client sur la simplicité d'utilisation du logiciel et sur les améliorations à apporter.
 
 ## 6. Demandes fonctionnelles
 
-- Gestion des réservations : Prise, modification et annulation des réservations, avec
-affichage des disponibilités des tables en temps réel.
-- Plan visuel des tables : Représentation graphique interactive des tables du restaurant, avec
-des options de fusion pour les groupes.
-- Suivi des commandes : Saisie, suivi des étapes de préparation, et consultation de
-l’historique des commandes.
-- Tableau de bord : Visualisation des statistiques clés (taux d’occupation des tables, nombre
-de commandes).
-- Sécurité : Accès restreint aux fonctions d’administration via mot de passe, sauvegardes
-régulières des données.
+Les fonctionnalités attendues du système de gestion des réservations de *La Bonne Fourchette* sont :
+
+- Gestion des réservations : prendre, modifier et annuler des réservations avec les informations clients (nom, téléphone, date, heure, nombre de personnes).
+- Gestion des tables : suivre en temps réel la disponibilité des tables (libres, réservées, occupées) et fusionner des tables pour les grands groupes.
+- Gestion des commandes : prendre des commandes, suivre leur statut (préparation, prête, servie) et consulter l'historique.
+- Plan de salle visuel : affichage interactif des tables libres ou réservées en temps réel.
+- Tableau de bord : statistiques sur les réservations, les commandes et le taux d'occupation des tables.
+- Sauvegarde locale : enregistrement des données localement sans besoin d'Internet.
+- Interface simple : navigation intuitive et réponse rapide.
+- Sécurité : sauvegarde automatique et protection par mot de passe pour les fonctions administratives.
 - Ergonomie : Interface simple et intuitive, avec des temps de réponse rapides, optimisée
 pour un écran de PC standard.
 - Technologie : Application développée en Python avec des sauvegardes locales sous forme
