@@ -48,7 +48,7 @@ Le système sera utilisé par :
 l’état des tables (occupées, libres, en nettoyage).
 
 
-## 5. Fonctionnalités Attendues
+## 5. Demandes fonctionnelles
 
 - Gestion des réservations : Prise, modification et annulation des réservations, avec
 affichage des disponibilités des tables en temps réel.
@@ -58,10 +58,6 @@ des options de fusion pour les groupes.
 l’historique des commandes.
 - Tableau de bord : Visualisation des statistiques clés (taux d’occupation des tables, nombre
 de commandes).
-
-
- ## 6. Exigences Non Fonctionnelles
-
 - Sécurité : Accès restreint aux fonctions d’administration via mot de passe, sauvegardes
 régulières des données.
 - Ergonomie : Interface simple et intuitive, avec des temps de réponse rapides, optimisée
