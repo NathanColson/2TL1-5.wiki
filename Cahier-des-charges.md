@@ -9,7 +9,6 @@ Date : 15/10/2024
 Version : 1.0
 
 
-***
 
 ## 1. Présentation du Contexte
 
