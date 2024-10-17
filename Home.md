@@ -4,9 +4,8 @@
 
 **Client** : Chef Gaston Gourmet
 
-**Date** : 15/10/2024
+**Date** : 18/10/2024
 
-**Version** : 1.0
 
 
 ## 1.Présentation du Client 
