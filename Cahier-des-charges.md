@@ -12,7 +12,9 @@ commandes de son restaurant.
 L’objectif est de mettre en place un système local ne nécessitant pas de connexion Internet,
 facile à utiliser par le personnel sur un ordinateur unique situé au restaurant. Ce système
 permettra de gérer les réservations, l’occupation des tables et le suivi des commandes.
-———————————————————————————————————————
+
+***
+
 2. Parties Prenantes
 - Client : Chef Gaston Gourmet, responsable du restaurant "La Bonne Fourchette".
 - Prestataire : Nathan Colson et Hugo Noppe (groupe : 2LT1-5).
