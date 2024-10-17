@@ -1,10 +1,10 @@
-**# CAHIER DES CHARGES**
+# CAHIER DES CHARGES
 
 **Projet** : Système de gestion des réservations et des tables pour "La Bonne Fourchette"
 
 **Client** : Chef Gaston Gourmet
 
-**Date **: 15/10/2024
+**Date** : 15/10/2024
 
 **Version** : 1.0
 
@@ -29,13 +29,14 @@ permettra de gérer les réservations, l’occupation des tables et le suivi des
 - Utilisateurs finaux : Le personnel de salle, les hôtes et hôtesses en charge des réservations.
 
 
-
 ## 3. Objectif du Projet
 
 Le but du projet est de développer une solution de gestion des réservations, des tables et
 des commandes qui soit locale, intuitive et efficace, permettant au personnel du restaurant
 de gérer ces tâches facilement sans dépendre d'une connexion internet ou d'une
-infrastructure externe. Cette solution doit contribuer à l'optimisation de l’espace, à la
+infrastructure externe. 
+
+Cette solution doit contribuer à l'optimisation de l’espace, à la
 fluidité du service et à une meilleure gestion des flux de clients.
 
 
@@ -105,4 +106,6 @@ Le budget total est de 28 000 €, réparti comme suit :
 ##  11. Maintenance
 
 Une maintenance régulière sera assurée pour corriger les bugs et mettre en place des
-sauvegardes manuelles. Le coût mensuel estimé pour la maintenance est de 500 €.
+sauvegardes manuelles. 
+
+Le coût mensuel estimé pour la maintenance est de 500 €.
