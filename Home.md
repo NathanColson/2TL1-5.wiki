@@ -9,27 +9,41 @@
 **Version** : 1.0
 
 
+## 1.Présentation du Client 
 
-## 1. Présentation du Contexte
+Chef Gaston Gourmet, créateur passionné de *La Bonne Fourchette*, un restaurant étoilé Michelin, allie tradition et créativité de la haute cuisine française pour offrir une expérience culinaire inoubliable. 
+
+Chaque détail, de l'assiette au service, est soigneusement supervisé. Le restaurant accueille des dîners romantiques, des repas d'affaires et des réunions familiales. 
+
+
+## 2. Présentation du Projet
 
 Chef Gaston Gourmet, à la tête du restaurant étoilé "La Bonne Fourchette", souhaite
 simplifier et automatiser la gestion quotidienne des réservations, des tables et des
 commandes de son restaurant.
 
 L’objectif est de mettre en place un système local ne nécessitant pas de connexion Internet,
-facile à utiliser par le personnel sur un ordinateur unique situé au restaurant. Ce système
-permettra de gérer les réservations, l’occupation des tables et le suivi des commandes.
+facile à utiliser par le personnel sur un ordinateur unique situé au restaurant.
+
+En mettant en place un logiciel qui permet de :
+
+- Une gestion simple des réservations (prise, modification, annulation).
+- Un suivi en temps réel des tables, indiquant celles qui sont libres ou occupées.
+- La modification de la disposition des tables pour les grands groupes.
+- La saisie et l'envoi des commandes en cuisine, avec suivi de l'avancement.
+- Un plan visuel de la salle pour optimiser la gestion des tables.
+- L'accès à des statistiques sur les réservations, l'occupation et les commandes.
 
 
 
-## 2. Parties Prenantes
+## 3. Parties Prenantes
 
 - Client : Chef Gaston Gourmet, responsable du restaurant "La Bonne Fourchette".
 - Prestataire : Nathan Colson et Hugo Noppe (groupe : 2LT1-5).
 - Utilisateurs finaux : Le personnel de salle, les hôtes et hôtesses en charge des réservations.
 
 
-## 3. Objectif du Projet
+## 4. Objectif du Projet
 
 Le but du projet est de développer une solution de gestion des réservations, des tables et
 des commandes qui soit locale, intuitive et efficace, permettant au personnel du restaurant
@@ -40,7 +54,7 @@ Cette solution doit contribuer à l'optimisation de l’espace, à la
 fluidité du service et à une meilleure gestion des flux de clients.
 
 
-## 4. Profils des Utilisateurs
+## 5. Profils des Utilisateurs
 
 Le système sera utilisé par :
 - Le personnel d’accueil : Pour gérer les réservations et l’occupation des tables.
@@ -48,7 +62,7 @@ Le système sera utilisé par :
 l’état des tables (occupées, libres, en nettoyage).
 
 
-## 5. Demandes fonctionnelles
+## 6. Demandes fonctionnelles
 
 - Gestion des réservations : Prise, modification et annulation des réservations, avec
 affichage des disponibilités des tables en temps réel.
