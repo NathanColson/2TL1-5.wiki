@@ -1,4 +1,4 @@
-# # # # # # # CAHIER DES CHARGES
+### CAHIER DES CHARGES
 
 Projet : Système de gestion des réservations et des tables pour "La Bonne Fourchette"
 
@@ -8,23 +8,31 @@ Date : 15/10/2024
 
 Version : 1.0
 
--------------------------------------------------------------------------------------------------
-1. Présentation du Contexte
+
+***
+
+## 1. Présentation du Contexte
+
 Chef Gaston Gourmet, à la tête du restaurant étoilé "La Bonne Fourchette", souhaite
 simplifier et automatiser la gestion quotidienne des réservations, des tables et des
 commandes de son restaurant.
+
 L’objectif est de mettre en place un système local ne nécessitant pas de connexion Internet,
 facile à utiliser par le personnel sur un ordinateur unique situé au restaurant. Ce système
 permettra de gérer les réservations, l’occupation des tables et le suivi des commandes.
 
 ***
 
-2. Parties Prenantes
+## 2. Parties Prenantes
+
 - Client : Chef Gaston Gourmet, responsable du restaurant "La Bonne Fourchette".
 - Prestataire : Nathan Colson et Hugo Noppe (groupe : 2LT1-5).
 - Utilisateurs finaux : Le personnel de salle, les hôtes et hôtesses en charge des réservations.
-———————————————————————————————————————
-3. Objectif du Projet
+
+***
+
+## 3. Objectif du Projet
+
 Le but du projet est de développer une solution de gestion des réservations, des tables et
 des commandes qui soit locale, intuitive et efficace, permettant au personnel du restaurant
 de gérer ces tâches facilement sans dépendre d'une connexion internet ou d'une
