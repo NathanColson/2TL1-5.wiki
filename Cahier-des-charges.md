@@ -1,12 +1,12 @@
-# CAHIER DES CHARGES
+**# CAHIER DES CHARGES**
 
-Projet : Système de gestion des réservations et des tables pour "La Bonne Fourchette"
+**Projet** : Système de gestion des réservations et des tables pour "La Bonne Fourchette"
 
-Client : Chef Gaston Gourmet
+**Client** : Chef Gaston Gourmet
 
-Date : 15/10/2024
+**Date **: 15/10/2024
 
-Version : 1.0
+**Version** : 1.0
 
 
 
