@@ -20,7 +20,7 @@ L’objectif est de mettre en place un système local ne nécessitant pas de con
 facile à utiliser par le personnel sur un ordinateur unique situé au restaurant. Ce système
 permettra de gérer les réservations, l’occupation des tables et le suivi des commandes.
 
-***
+
 
 ## 2. Parties Prenantes
 
@@ -28,7 +28,7 @@ permettra de gérer les réservations, l’occupation des tables et le suivi des
 - Prestataire : Nathan Colson et Hugo Noppe (groupe : 2LT1-5).
 - Utilisateurs finaux : Le personnel de salle, les hôtes et hôtesses en charge des réservations.
 
-***
+
 
 ## 3. Objectif du Projet
 
@@ -37,14 +37,18 @@ des commandes qui soit locale, intuitive et efficace, permettant au personnel du
 de gérer ces tâches facilement sans dépendre d'une connexion internet ou d'une
 infrastructure externe. Cette solution doit contribuer à l'optimisation de l’espace, à la
 fluidité du service et à une meilleure gestion des flux de clients.
-———————————————————————————————————————
-4. Profils des Utilisateurs
+
+
+## 4. Profils des Utilisateurs
+
 Le système sera utilisé par :
 - Le personnel d’accueil : Pour gérer les réservations et l’occupation des tables.
 - Les serveurs et le personnel de salle : Pour suivre et enregistrer les commandes, ainsi que
 l’état des tables (occupées, libres, en nettoyage).
-———————————————————————————————————————
-5. Fonctionnalités Attendues
+
+
+## 5. Fonctionnalités Attendues
+
 - Gestion des réservations : Prise, modification et annulation des réservations, avec
 affichage des disponibilités des tables en temps réel.
 - Plan visuel des tables : Représentation graphique interactive des tables du restaurant, avec
@@ -53,40 +57,52 @@ des options de fusion pour les groupes.
 l’historique des commandes.
 - Tableau de bord : Visualisation des statistiques clés (taux d’occupation des tables, nombre
 de commandes).
-———————————————————————————————————————
- 6. Exigences Non Fonctionnelles
+
+
+ ## 6. Exigences Non Fonctionnelles
+
 - Sécurité : Accès restreint aux fonctions d’administration via mot de passe, sauvegardes
 régulières des données.
 - Ergonomie : Interface simple et intuitive, avec des temps de réponse rapides, optimisée
 pour un écran de PC standard.
 - Technologie : Application développée en Python avec des sauvegardes locales sous forme
 de fichiers CSV ou dans une base de données SQLite.
-———————————————————————————————————————
- 7. Contraintes Techniques
+
+
+##  7. Contraintes Techniques
+
 - Système local sans serveur distant : Le système fonctionnera exclusivement sur un
 ordinateur local sans connexion Internet.
 - Stockage des données : Les données (réservations, commandes) seront stockées
 localement sur l’ordinateur.
 - Technologies : Utilisation de Python avec une interface graphique (Tkinter ou PyQt).
-———————————————————————————————————————
- 8. Gestion du Projet
+
+
+##  8. Gestion du Projet
+
 Le projet sera divisé en deux phases :
 - Phase 1 (3 mois) : Design, développement des fonctionnalités principales (réservations,
 gestion des tables, prise de commandes).
 - Phase 2 (2 mois) : Tests, optimisation de l’interface, ajout du tableau de bord et des
 statistiques.
-———————————————————————————————————————
- 9. Minimum Viable Product (MVP)
+
+
+##  9. Minimum Viable Product (MVP)
+
 Le MVP inclura une interface de gestion des réservations et un plan visuel des tables,
 permettant d’effectuer les tâches de base : prise de réservations et suivi des tables
 occupées/libres.
-———————————————————————————————————————
- 10. Budget
+
+
+ ## 10. Budget
+
 Le budget total est de 28 000 €, réparti comme suit :
 - Développement (interface et back-end) : 20 000 €
 - Tests et optimisation : 5 000 €
 - Formation et installation : 3 000 €
-———————————————————————————————————————
- 11. Maintenance
+
+
+##  11. Maintenance
+
 Une maintenance régulière sera assurée pour corriger les bugs et mettre en place des
 sauvegardes manuelles. Le coût mensuel estimé pour la maintenance est de 500 €.
