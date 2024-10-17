@@ -8,7 +8,7 @@
 
 
 
-## 1.Présentation du Client 
+## 1. Présentation du Client 
 
 Chef Gaston Gourmet, créateur passionné de *La Bonne Fourchette*, un restaurant étoilé Michelin, allie tradition et créativité de la haute cuisine française pour offrir une expérience culinaire inoubliable. 
 
