@@ -4,6 +4,8 @@
 
 **Client** : Chef Gaston Gourmet
 
+**Groupe** : Nathan Colson et Hugo Noppe (2TL1-5)
+
 **Date** : 18/10/2024
 
 
