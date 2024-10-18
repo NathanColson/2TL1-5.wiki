@@ -106,9 +106,15 @@ statistiques. Des améliorations seront aussi à faire en fonction des retours d
 
 ##  9. Minimum Viable Product (MVP)
 
-Le MVP inclura une interface de gestion des réservations et un plan visuel des tables,
-permettant d’effectuer les tâches de base : prise de réservations et suivi des tables
-occupées/libres.
+Le MVP du système de gestion pour La Bonne Fourchette inclut les fonctionnalités essentielles suivantes :
+
+- Prise de réservation : Interface simple pour entrer/modifier/annuler les réservations avec les informations de base (nom, téléphone, date, heure, nombre de personnes).
+- Gestion des tables : Visuel en temps réel montrant les tables libres, réservées, ou occupées.
+Prise de commande liée aux tables : Enregistrement des commandes par table et suivi de leur statut (en préparation, prête, servie).
+- Plan de salle basique : Affichage des tables avec indication des réservations.
+Sauvegarde locale automatique : Protection des données sans dépendance à Internet.
+
+Ce MVP permettra une gestion plus fluide des réservations et des tables tout en garantissant un fonctionnement fiable du restaurant.
 
 
  ## 10. Budget
