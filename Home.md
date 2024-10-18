@@ -97,9 +97,9 @@ localement sur l’ordinateur.
 
 Le projet sera divisé en deux phases :
 - Phase 1 (3 mois) : Design, développement des fonctionnalités principales (réservations,
-gestion des tables, prise de commandes).
+gestion des tables, prise de commandes). Le système devrait déjà être utilisable dans le restaurant.
 - Phase 2 (2 mois) : Tests, optimisation de l’interface, ajout du tableau de bord et des
-statistiques.
+statistiques. Des améliorations seront aussi à faire en fonction des retours de l'équipe du client. 
 
 
 ##  9. Minimum Viable Product (MVP)
