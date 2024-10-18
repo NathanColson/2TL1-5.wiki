@@ -8,6 +8,8 @@
 
 **Date** : 18/10/2024
 
+**Lien vers le chatbot** : https://chatgpt.com/share/67121dac-cd2c-8011-a1e3-c516508f09b0
+
 
 
 ## 1. Présentation du Client 
