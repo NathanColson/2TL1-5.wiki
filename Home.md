@@ -131,8 +131,36 @@ Les demandes fonctionnelles correspondent aux fonctionnalités principales que l
 
 ## 7. Demandes non fonctionnelles
 
+Les demandes non fonctionnelles définissent les exigences de qualité, de performance, et de sécurité :
 
-##  7. Contraintes Techniques
+1. Simplicité et Réactivité
+
+   Interface utilisateur intuitive : le logiciel doit être simple à utiliser même pour des utilisateurs peu familiers avec la technologie. Les actions courantes (prise de réservation, visualisation des tables, etc.) doivent être réalisables en quelques clics.
+
+   Temps de réponse rapide : le logiciel doit être réactif pour ne pas ralentir le service, surtout pendant les heures de pointe.
+
+2. Fonctionnement en Mode Local
+
+   Autonomie hors connexion : le logiciel doit fonctionner sans connexion Internet, avec toutes les données stockées en local pour éviter les interruptions dues à des problèmes de réseau.
+
+   Sauvegarde automatique des données : sauvegarde régulière des informations de réservation, d'occupation, et de commandes pour minimiser les risques de perte de données.
+
+3. Sécurité des Données
+
+   Protection par mot de passe : l’accès à certaines fonctionnalités sensibles, comme la suppression de données ou l’accès aux statistiques, doit être restreint par un mot de passe pour prévenir toute manipulation non autorisée.
+
+   Gestion des droits utilisateurs : capacité de créer des comptes avec différents niveaux d’accès (par exemple, un accès limité pour le personnel de salle et un accès complet pour le gestionnaire).
+
+4. Évolutivité
+
+   Conception modulaire : le logiciel doit être conçu pour permettre l’ajout futur de nouvelles fonctionnalités, comme des analyses statistiques avancées, ou des intégrations avec des systèmes de fidélisation ou de marketing.
+
+5. Compatibilité Matérielle
+
+   Logiciel léger : le programme doit pouvoir fonctionner efficacement sur un ordinateur de gamme moyenne sans nécessiter une puissance de calcul élevée.
+
+
+##  8. Contraintes Techniques
 
 - Système local sans serveur distant : Le système fonctionnera exclusivement sur un
 ordinateur local sans connexion Internet.
@@ -141,7 +169,7 @@ localement sur l’ordinateur.
 - Technologies : Utilisation de Python avec une interface graphique (Tkinter ou PyQt).
 
 
-##  8. Planification du Projet
+##  9. Planification du Projet
 
 Phases du projet et moments clés de suivi client
 ### Phase 1 : Développement du Minimum Produit Viable (MPV) - Durée : 3 mois
@@ -186,7 +214,7 @@ Suivi mensuel pendant les 3 premiers mois d’utilisation :
 
 
 
-##  9. Minimum Viable Product (MVP)
+##  10. Minimum Viable Product (MVP)
 
 Le MVP du système de gestion pour La Bonne Fourchette inclut les fonctionnalités essentielles suivantes :
 
@@ -199,7 +227,7 @@ Sauvegarde locale automatique : Protection des données sans dépendance à Inte
 Ce MVP permettra une gestion plus fluide des réservations et des tables tout en garantissant un fonctionnement fiable du restaurant.
 
 
- ## 10. Budget
+ ## 11. Budget
 
 Le budget total est de 28 000 €, réparti comme suit :
 - Développement (interface et back-end) : 20 000 €
