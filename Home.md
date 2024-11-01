@@ -70,20 +70,66 @@ Ces utilisateurs feront des retours au client sur la simplicité d'utilisation d
 
 ## 6. Demandes fonctionnelles
 
-Les fonctionnalités attendues du système de gestion des réservations de *La Bonne Fourchette* sont :
+Les demandes fonctionnelles correspondent aux fonctionnalités principales que le logiciel doit fournir pour répondre aux besoins opérationnels du restaurant :
 
-- Gestion des réservations : prendre, modifier et annuler des réservations avec les informations clients (nom, téléphone, date, heure, nombre de personnes).
-- Gestion des tables : suivre en temps réel la disponibilité des tables (libres, réservées, occupées) et fusionner des tables pour les grands groupes.
-- Gestion des commandes : prendre des commandes, suivre leur statut (préparation, prête, servie) et consulter l'historique.
-- Plan de salle visuel : affichage interactif des tables libres ou réservées en temps réel.
-- Tableau de bord : statistiques sur les réservations, les commandes et le taux d'occupation des tables.
-- Sauvegarde locale : enregistrement des données localement sans besoin d'Internet.
-- Interface simple : navigation intuitive et réponse rapide.
-- Sécurité : sauvegarde automatique et protection par mot de passe pour les fonctions administratives.
-- Ergonomie : Interface simple et intuitive, avec des temps de réponse rapides, optimisée
-pour un écran de PC standard.
-- Technologie : Application développée en Python avec des sauvegardes locales sous forme
-de fichiers CSV ou dans une base de données SQLite.
+1. Prise de Réservations
+
+   Formulaire de réservation permettant de saisir les informations essentielles :
+   - Nom du client.
+   - Numéro de téléphone.
+   - Date et heure de la réservation.
+   - Nombre de personnes.
+
+   Attribution automatique des tables : le logiciel doit suggérer une table en fonction de la capacité et de la disponibilité, en évitant les doubles réservations.
+
+   Gestion des modifications et annulations de réservations :
+   - Possibilité de modifier les informations d’une réservation (changement de date, heure, nombre de personnes, etc.).
+   - Annulation simple d’une réservation en conservant un historique pour référence future.
+
+   Capacité d'ajouter ou de retirer des tables : le personnel doit pouvoir adapter la liste des tables disponibles en fonction des besoins du restaurant ou des événements spéciaux.
+
+2. Gestion des Tables
+
+   Visualisation en temps réel de l’état de chaque table (libre, réservée, occupée, ou en nettoyage), pour une gestion claire de l’occupation.
+
+   Représentation graphique du plan de salle :
+   - Visualisation des tables avec un emplacement correspondant à la disposition réelle de la salle.
+   - Chaque table est définie par un numéro unique, sa capacité, et ses coordonnées sur le plan.
+
+   Fusion des tables : possibilité de fusionner des tables adjacentes pour les groupes. Cette fusion doit être facilement activable dans l'interface et afficher la nouvelle capacité totale.
+
+   Ajout/suppression de tables sur le plan visuel en cas de réaménagement ou d’événements.
+
+3. Prise de Commandes et Suivi
+
+   Saisie des commandes : chaque commande doit être liée à une table spécifique. Le personnel de salle doit pouvoir sélectionner la table, saisir les plats commandés, et transmettre la commande en cuisine.
+
+   Suivi de l’état des commandes :
+   - Statuts de commande : en préparation, prête, servie.
+   - Notifications automatiques au personnel de salle dès qu’une commande est prête, afin d’optimiser le service.
+
+   Consultation de l’historique de commandes par table, permettant au personnel de revoir les commandes si nécessaire.
+
+4. Plan de Salle Visuel
+
+   Affichage d’un plan de salle conforme au plan physique du restaurant :
+   - Vue d’ensemble de l’état des tables en temps réel.
+   - Visualisation rapide des tables libres, réservées, et occupées pour optimiser le placement des clients.
+
+   Mise à jour du plan de salle : le système doit permettre de réaménager facilement le plan en cas de changement de configuration.
+
+5. Tableau de Bord et Statistiques
+
+   Indicateurs clés de performance pour aider la gestion :
+   - Taux d’occupation des tables : pourcentage de tables occupées sur une période donnée.
+   - Nombre de clients servis (par jour, semaine, mois).
+   - Identification des heures de pointe.
+   - Taux d’annulation des réservations.
+   - Temps moyen d’occupation d’une table.
+
+   Filtrage des données : capacité à afficher les données par jour, semaine, créneau horaire, etc., pour une analyse précise.
+
+## 7. Demandes non fonctionnelles
 
 
 ##  7. Contraintes Techniques
@@ -159,9 +205,6 @@ Le budget total est de 28 000 €, réparti comme suit :
 - Développement (interface et back-end) : 20 000 €
 - Tests et optimisation : 5 000 €
 - Formation et installation : 3 000 €
-
-
-##  11. Maintenance
 
 Une maintenance régulière sera assurée pour corriger les bugs et mettre en place des
 sauvegardes manuelles. 
