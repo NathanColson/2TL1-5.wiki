@@ -68,7 +68,32 @@ l’état des tables (occupées, libres, en nettoyage).
 
 Ces utilisateurs feront des retours au client sur la simplicité d'utilisation du logiciel et sur les améliorations à apporter.
 
-## 6. Demandes fonctionnelles
+
+## 6. Plan des Tables et Positionnement dans l'Espace Physique
+
+Pour gérer les tables de manière optimale et permettre au logiciel de visualiser leur emplacement dans le restaurant, voici une approche détaillée :
+
+1. Identification et Capacité des Tables
+   - Numéros et capacités fixes : Chaque table a un numéro unique et une capacité fixe, facilitant la gestion et l’assignation des réservations :
+      - Par exemple : Table 1 (4 personnes), Table 2 (2 personnes), Table 3 (6 personnes).
+   - Gestion des groupes : Pour les grandes réservations, le système fusionne automatiquement les tables adjacentes (par exemple, Table 1 et Table 2 pour un groupe de 6 personnes), en les marquant comme une seule unité pour éviter la double réservation.
+
+2. Plan de Salle Numérique
+   - Plan visuel : Le logiciel intègre une représentation visuelle de la salle du restaurant, correspondant à l’agencement physique avec des icônes pour chaque table.
+   - Coordonnées de positionnement : Chaque table est placée sur le plan avec des coordonnées spécifiques (ex. : Table 1 à (100, 150)). En cas de réorganisation, les tables peuvent être déplacées directement sur le plan.
+
+3. Suivi en Temps Réel
+   - Codes couleur : Le plan de salle affiche l’état de chaque table en temps réel (libre, réservée, occupée, en nettoyage) pour une vue d’ensemble rapide.
+   - Option de suivi avancé (si nécessaire) : Des capteurs RFID ou Bluetooth peuvent être intégrés pour détecter automatiquement tout déplacement des tables et mettre à jour le plan en conséquence.
+
+4. Vue par Rôle
+   - Responsable de salle : Accès complet pour gérer l’agencement, les réservations et les fusions de tables.
+   - Personnel en salle : Vue simplifiée du plan pour consulter l’état des tables, les réservations, et les commandes en attente.
+
+Cette configuration améliore la fluidité des opérations et permet une gestion de l’espace efficace, tout en restant adaptable aux besoins futurs du restaurant.
+
+
+## 7. Demandes fonctionnelles
 
 Les demandes fonctionnelles correspondent aux fonctionnalités principales que le logiciel doit fournir pour répondre aux besoins opérationnels du restaurant :
 
@@ -129,7 +154,7 @@ Les demandes fonctionnelles correspondent aux fonctionnalités principales que l
 
    Filtrage des données : capacité à afficher les données par jour, semaine, créneau horaire, etc., pour une analyse précise.
 
-## 7. Demandes non fonctionnelles
+## 8. Demandes non fonctionnelles
 
 Les demandes non fonctionnelles définissent les exigences de qualité, de performance, et de sécurité :
 
@@ -160,7 +185,7 @@ Les demandes non fonctionnelles définissent les exigences de qualité, de perfo
    Logiciel léger : le programme doit pouvoir fonctionner efficacement sur un ordinateur de gamme moyenne sans nécessiter une puissance de calcul élevée.
 
 
-##  8. Contraintes Techniques
+##  9. Contraintes Techniques
 
 - Système local sans serveur distant : Le système fonctionnera exclusivement sur un
 ordinateur local sans connexion Internet.
@@ -169,7 +194,7 @@ localement sur l’ordinateur.
 - Technologies : Utilisation de Python avec une interface graphique (Tkinter ou PyQt).
 
 
-##  9. Planification du Projet
+##  10. Planification du Projet
 
 Phases du projet et moments clés de suivi client
 ### Phase 1 : Développement du Minimum Produit Viable (MPV) - Durée : 3 mois
@@ -214,7 +239,7 @@ Suivi mensuel pendant les 3 premiers mois d’utilisation :
 
 
 
-##  10. Minimum Viable Product (MVP)
+##  11. Minimum Viable Product (MVP)
 
 Le MVP du système de gestion pour La Bonne Fourchette inclut les fonctionnalités essentielles suivantes :
 
@@ -227,7 +252,7 @@ Sauvegarde locale automatique : Protection des données sans dépendance à Inte
 Ce MVP permettra une gestion plus fluide des réservations et des tables tout en garantissant un fonctionnement fiable du restaurant.
 
 
- ## 11. Budget
+ ## 12. Budget
 
 Le budget total est de 28 000 €, réparti comme suit :
 - Développement (interface et back-end) : 20 000 €
