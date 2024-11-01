@@ -95,13 +95,49 @@ localement sur l’ordinateur.
 - Technologies : Utilisation de Python avec une interface graphique (Tkinter ou PyQt).
 
 
-##  8. Gestion du Projet
+##  8. Planification du Projet
 
-Le projet sera divisé en deux phases :
-- Phase 1 (3 mois) : Design, développement des fonctionnalités principales (réservations,
-gestion des tables, prise de commandes). Le système devrait déjà être utilisable dans le restaurant.
-- Phase 2 (2 mois) : Tests, optimisation de l’interface, ajout du tableau de bord et des
-statistiques. Des améliorations seront aussi à faire en fonction des retours de l'équipe du client. 
+Phases du projet et moments clés de suivi client
+### Phase 1 : Développement du Minimum Produit Viable (MPV) - Durée : 3 mois
+
+Semaine 1 - Réunion de lancement :
+
+- Validation des fonctionnalités essentielles et de l’interface.
+- Définition des besoins spécifiques avec prise en compte des détails de navigation et ergonomie.
+
+Fin du 1er mois - Premier retour client :
+
+- Présentation d’une version initiale avec les éléments de base de la gestion des réservations.
+- Recueil des premiers retours pour affiner l’interface utilisateur et la logique de navigation.
+
+Fin du 2e mois - Deuxième retour client :
+
+- Démonstration d’une gestion avancée des réservations et de la visualisation des tables.
+- Test du module de prise de commande, vérification de la fluidité et des performances.
+- Ajustements basés sur les retours de l’équipe pour garantir l’intuitivité.
+
+Fin du 3e mois - Retour final pour le MPV :
+
+- Livraison d’une version fonctionnelle du MPV pour tests en conditions réelles.
+- Prise des retours d’utilisation pour préparer la Phase 2.
+
+### Phase 2 : Tests, Optimisation et Fonctionnalités Avancées - Durée : 2 mois
+
+Milieu du 4e mois - Retour client intermédiaire :
+
+Présentation des améliorations intégrées (sécurité, sauvegarde locale, fusion de tables).
+Test des fonctionnalités nouvelles ou ajustées selon l’évolution des besoins.
+
+Fin du 5e mois - Retour final et validation du projet :
+
+- Validation finale et formation rapide de l’équipe pour prise en main du système.
+- Installation définitive en cuisine et vérification des sauvegardes et de la sécurité.
+- Suivi post-lancement
+
+Suivi mensuel pendant les 3 premiers mois d’utilisation :
+
+- Contrôle de la performance et ajustement aux évolutions éventuelles des besoins du restaurant.
+
 
 
 ##  9. Minimum Viable Product (MVP)
@@ -130,4 +166,4 @@ Le budget total est de 28 000 €, réparti comme suit :
 Une maintenance régulière sera assurée pour corriger les bugs et mettre en place des
 sauvegardes manuelles. 
 
-Le coût mensuel estimé pour la maintenance est de 500 €.
+Le coût mensuel estimé pour la maintenance est entre 100 et 500 € en fonction du travail à fournir.
