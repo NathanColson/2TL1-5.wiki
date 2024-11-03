@@ -4,7 +4,7 @@
 
 **Client** : Chef Gaston Gourmet
 
-**Groupe** : Nathan Colson et Hugo Noppe (2TL1-5)
+**Groupe** : Nathan Colson (2TL1-5)
 
 **Date** : 01/11/2024
 
@@ -43,7 +43,7 @@ En mettant en place un logiciel qui permet de :
 Les personnes impliquées dans la création du logiciel :
 
 - Client : Chef Gaston Gourmet, responsable du restaurant "La Bonne Fourchette".
-- Prestataire : Nathan Colson et Hugo Noppe (groupe : 2LT1-5).
+- Prestataire : Nathan Colson (groupe : 2LT1-5).
 - Utilisateurs finaux : Le personnel de salle, les hôtes et hôtesses en charge des réservations.
 
 
